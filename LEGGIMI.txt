@@ -1,40 +1,17 @@
-BOZZA LANDING PAGE — WWW.VERSOILSOLLEVANTE.IT
+VERSO IL SOL LEVANTE — VERSIONE 2.0
 
-CONTENUTO
-- index.html
-- style.css
-- script.js
-- CNAME
-- immagini della landing page
+Modifiche:
+- nuova home con Monte Fuji, pagoda e aereo JAPAN 2027;
+- petali animati;
+- eliminate le sezioni “Le emozioni che vorremmo vivere” e “La nostra avventura comincia da qui”;
+- testo QR: “Scansione per dare un contributo”;
+- QR corretto;
+- IBAN corretto: IT55R0306938053100000003640;
+- intestatario: Grazio Santoro.
 
-ANTEPRIMA
-Aprire index.html con Chrome, Edge, Firefox o Safari.
-
-DOMINIO
-Il file CNAME contiene:
-www.versoilsollevante.it
-
-Per pubblicare il sito occorre:
-1. acquistare o registrare il dominio;
-2. caricare questi file su un hosting;
-3. configurare i record DNS indicati dall'hosting;
-4. attivare il certificato HTTPS.
-
-DATI CONTRIBUTO INSERITI
-Intestatario: Grazio Santoro
-IBAN: IT55R0306938053100000003640
-Causale: Regalo viaggio Giappone 2027
-
-NOTA IMMAGINI
-Alcune immagini fornite presentano watermark. Prima della pubblicazione definitiva
-è consigliabile sostituirle con immagini di proprietà o correttamente licenziate.
-
-
-IMMAGINI AGGIORNATE
-- fuji-pagoda.jpg
-- japan-map.jpg
-- fuji-lake-kimono.png
-- torii-kyoto.jpg
-- sushi.jpg
-
-Questa versione usa esclusivamente le immagini più recenti fornite dall'utente.
+Per aggiornare GitHub:
+1. Estrai lo ZIP.
+2. Nel repository graziosanto-sys/versoilsollevante scegli Add file > Upload files.
+3. Carica tutti i file estratti, sostituendo quelli esistenti.
+4. Commit: “Aggiornamento sito versione 2.0”.
+5. Attendi 1-2 minuti e aggiorna www.versoilsollevante.it.
